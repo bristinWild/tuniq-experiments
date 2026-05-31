@@ -1,0 +1,13 @@
+[package]
+name = "method-guest"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "eligibility"
+path = "src/main.rs"
+
+[dependencies]
+risc0-zkvm = { version = "3.0", default-features = false, features = ["std"] }
+
+[workspace]
