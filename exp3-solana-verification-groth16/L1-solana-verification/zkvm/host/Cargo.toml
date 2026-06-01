@@ -1,0 +1,17 @@
+[package]
+name = "host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+risc0-zkvm = { version = "3.0" }
+methods = { path = "../methods" }
+shared = { path = "../../shared" }
+confidential_predicate_verifier = { path = "../../programs/confidential_predicate_verifier", features = [
+    "cpi",
+] }
+verifier_router = { git = "https://github.com/boundless-xyz/risc0-solana", tag = "v3.0.0", package = "verifier_router" }
+groth_16_verifier = { git = "https://github.com/boundless-xyz/risc0-solana", tag = "v3.0.0", package = "groth_16_verifier" }
+anchor-client = "0.31.1"
+borsh = "0.10.3"
+tokio = { version = "1", features = ["full"] }

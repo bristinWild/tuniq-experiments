@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Rust / build
+target/
+**/target/
+
+# Solana / Anchor
+test-ledger/
+**/test-ledger/
+.anchor/
+**/.anchor/
+*.so
+
+# Node
+node_modules/
+**/node_modules/

@@ -1,0 +1,15 @@
+[package]
+name = "predicate_guest"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[[bin]]
+name = "predicate_guest"
+path = "src/main.rs"
+
+[dependencies]
+risc0-zkvm = { version = "3.0", default-features = false, features = ["std"] }
+borsh = "0.10.3"
+shared = { path = "../../../shared" }

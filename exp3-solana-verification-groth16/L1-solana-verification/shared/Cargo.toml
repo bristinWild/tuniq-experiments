@@ -1,0 +1,8 @@
+[package]
+name = "shared"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Match Anchor's Borsh (0.10.x) for on-chain compatibility.
+borsh = "0.10.3"
