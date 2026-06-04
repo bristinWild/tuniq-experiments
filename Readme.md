@@ -182,11 +182,11 @@ tuniq-experiments/
 │   ├── L1-Privacy-mechanic/          Layer 1: secret stays out of the output
 │   └── L2-the-moat/                  Layer 2: shielded value on real Logos
 ├── exp3-solana-verification-groth16/ Experiment 3: Solana settlement
-│   ├── L1-solana-verification/       On-chain verifier program
-│   └── L2-groth16-proof/             Groth16 proof + verification tests
-├── proof_seal.bin                    A real Groth16 proof of the predicate
-├── journal.bin                       Its public output (eligible + threshold)
-└── image_id.txt                      The guest program's identity
+    ├── L1-solana-verification/       On-chain verifier program
+    └── L2-groth16-proof/             Groth16 proof + verification tests
+    ├── proof_seal.bin                    A real Groth16 proof of the predicate
+    ├── journal.bin                       Its public output (eligible + threshold)
+    └── image_id.txt                      The guest program's identity
 ```
 
 Each experiment folder contains its own detailed `EXPERIMENT-N-RESULTS.md` with
